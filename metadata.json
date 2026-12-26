@@ -1,0 +1,6 @@
+{
+  "name": "Moto Atlas",
+  "description": "An illustrated motorcycle encyclopedia with an editorial homepage, interactive specification catalog, and personal rider profile and garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
